@@ -1,4 +1,5 @@
 ---
+layout: project
 title: "Redesigning an automotive air conditioner for R-1234yf"
 description: "How a refrigerant change affects compressor sizing and power at a fixed 6.50 kW cooling load."
 technologies: ["Thermodynamics", "Refrigerant property tables", "Vapor-compression refrigeration"]
