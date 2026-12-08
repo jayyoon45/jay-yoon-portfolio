@@ -1,6 +1,6 @@
 # Jay Yoon | Engineering Portfolio
 
-[View my portfolio](PASTE-YOUR-URL-HERE)
+[View my portfolio](https://jayyoon45.github.io/jay-yoon-portfolio/)
 
 I study environmental engineering at Cornell and enjoy hands-on design work, especially robotics and 3D printing. I’m interested in research and internships in renewable energy, battery systems, and engineering design.
 
